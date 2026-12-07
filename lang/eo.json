@@ -1,0 +1,92 @@
+{
+    "program_title": "WinDict v{}",
+    
+    "title_downloading_lists": "Elŝutante vortarojn",
+    "title_server_manager": "Administri DICT-servilojn",
+
+    "init_error_title": "Inicialiga eraro",
+    "init_error_message": "Inicialiga eraro okazis: ",
+    "download_complete_title": "Elŝuto kompletiĝis",
+    "download_complete_message": "{} vortaro(j) kaj {} strategio(j) elŝutitaj el {}.",
+    "download_error_title": "Elŝuta eraro",
+    "download_error_message": "Elŝuta eraro okazis: {}",
+    "no_servers_title": "Ne estas servilo",
+    "no_servers_message": "Antaŭe agordu servilon en Elektoj.",
+    "network_error_title": "Reta eraro",
+    "network_error_message": "Ne povas kompletigi demandon:\n{}",
+    "missing_hostname_title": "Mankas servila adreso",
+    "missing_hostname_message": "Tajpu la adreson de la servilo.",
+    "invalid_port_title": "Malvalida haveno",
+    "invalid_port_message": "La havennombro devas esti inter 1 kaj 65535.",
+
+    "statuslabel_defs_found": "{} difino(j) trovita(j) por '{}'.",
+    "statuslabel_matches_found": "{} kongruo(j) trovita(j) por '{}'.",
+    
+    "no_exact_match": "Ne trovis precizajn difinojn por '{}'.\n\nProvu uzi la butonon 'Kongruoj' por serĉi similajn vortojn.",
+    "no_matches": "Ne trovis kongruojn por '{}'.",
+    "no_results": "Ne trovis rezultojn por '{}'.",
+    "no_servers": "Ne estas agorditaj serviloj.",
+
+    "connecting_to": "Konektante al servilo {}...",
+    "cannot_get_dblist": "Ne eblis ricevi la liston de vortaroj de la servilo {}.",
+    "connection_error": "Eraro de konekto.",
+    "weird_server_reply": "Stranga respondo de la servilo.",
+
+    "server_default_strat": "Defaŭlta strategio de la servilo...",
+    "dict_first": "Unua kongruo...",
+    "dict_all": "Ĉiuj kongruoj...",
+    
+    "match_error": "Eraro dum serĉo de kongruoj.",
+    
+    "searching_for_defs": "Serĉante difinojn por '{}'...",
+    "searching_for_matches": "Serĉante kongruojn por '{}'...",
+    
+    "menubar_options": "Elektoj",
+    "menubar_server": "Servilo",
+    "menubar_help": "Helpo",
+
+    "selected_server": "Nuna servilo: {} ({}:{})",
+    "selected_server_noport": "Nuna servilo: {} ({})",
+    
+    "label_word": "Vorto:",
+    "label_db": "Vortaro:",
+    "label_strat": "Strategio:",
+    "label_server_name": "Montra nomo:",
+    "label_server_address": "Servila adreso:",
+    "label_server_port": "Havennombro:",
+    
+    "opt_download_lists": "Elŝuti listojn...",
+    "opt_manage_servers": "Administri servilojn...",
+    "opt_exit": "Eliri",
+    "opt_about": "Pri...",
+
+    "panellabel_defs": "Difinoj",
+    "panellabel_matches": "Kongruoj",
+
+    "button_define": "Difini",
+    "button_match": "Kongruoj",
+    "button_servers_add": "Aldoni",
+    "button_servers_remove": "Forigi",
+    "button_servers_close": "Fermi",
+
+    "state_connecting": "Konektante...",
+    "state_disconnecting": "Malkonektante...",
+    "state_connected": "Konektita",
+    "state_disconnected": "Malkonektita",
+    "state_client_cmd": "Identigante klienton...",
+    "state_downloading_dblist": "Elŝutante liston de vortaroj... ({}/{})",
+    "state_downloading_stratlist": "Elŝutante liston de strategioj... ({}/{})",
+    "state_searching_definitions": "Serĉante difinojn...",
+    "state_ready": "Preta.",
+    
+    "tablelabel_server_name": "Nomo",
+    "tablelabel_server_address": "Adreso",
+    "tablelabel_server_port": "Haveno",
+ 
+    "about_title": "Pri WinDict",
+    "about_text": "WinDict estas malfermitkoda DICT-kliento por Vindozo. Ĝi ebligas serĉi difinojn kaj kongruojn de vortoj en DICT-serviloj. \nAŭtorrajtoj 2026-hodiaŭ, Super Santi Corp.\nhttps://github.com/super-santi-corp/windict",
+
+    "button_ok": "Konsentite",
+
+    "instruction_downloading": "Elŝutante la listojn de vortaroj kaj strategioj haveblaj en la servilo. Nur necesas fari ĝin unue, kaj ĝi povas daŭri kelkajn minutojn se vi havas malrapidan konekton al la servilo."
+}

@@ -1,0 +1,3 @@
+[lint]
+# Enable standard error checks, pyflakes, and pyupgrade rules
+select = ["E", "F", "UP"]

@@ -1,0 +1,92 @@
+{
+    "program_title": "WinDict v{}",
+
+    "title_downloading_lists": "Descargando listas",
+    "title_server_manager": "Administrar servidores DICT",
+    
+    "init_error_title": "Error al iniciar",
+    "init_error_message": "Ocurrió un error de inicio: ",
+    "download_complete_title": "Descarga completada",
+    "download_complete_message": "Se descargaron {} diccionarios y {} estrategias desde {}.",
+    "download_error_title": "Error de descarga",
+    "download_error_message": "Ocurrió un error de descarga: {}",
+    "no_servers_title": "Sin servidor",
+    "no_servers_message": "Configura primero un servidor en Opciones.",
+    "network_error_title": "Error de red",
+    "network_error_message": "No se pudo completar la consulta:\n{}",
+    "missing_hostname_title": "Falta dirección del servidor",
+    "missing_hostname_message": "Ingresa la dirección del servidor.",
+    "invalid_port_title": "Puerto inválido",
+    "invalid_port_message": "El puerto debe estar entre 1 y 65535.",
+
+    "statuslabel_defs_found": "{} definiciones encontradas para '{}'.",
+    "statuslabel_matches_found": "{} coincidencias encontradas para '{}'.",
+    
+    "no_exact_match": "No se encontraron definiciones exactas para '{}'.\n\nPrueba usar el botón 'Coincidencias' para buscar palabras similares.",
+    "no_matches": "Sin coincidencias para '{}'.",
+    "no_results": "Sin resultados para '{}'.",
+    "no_servers": "No hay servidores configurados.",
+
+    "connecting_to": "Conectando al servidor {}...",
+    "cannot_get_dblist": "No se pudo obtener la lista de diccionarios del servidor {}.",
+    "connection_error": "Error de conexión.",
+    "weird_server_reply": "Respuesta inesperada del servidor.",
+
+    "server_default_strat": "Estrategia predeterminada del servidor...",
+    "dict_first": "Primera coincidencia...",
+    "dict_all": "Todas coincidencias...",
+    
+    "match_error": "Error al buscar coincidencias.",
+    
+    "searching_for_defs": "Buscando definiciones para '{}'...",
+    "searching_for_matches": "Buscando coincidencias para '{}'...",
+    
+    "menubar_options": "Opciones",
+    "menubar_server": "Servidor",
+    "menubar_help": "Ayuda",
+    
+    "selected_server": "Servidor activo: {} ({}:{})",
+    "selected_server_noport": "Servidor activo: {} ({})",
+    
+    "label_word": "Palabra:",
+    "label_db": "Diccionario:",
+    "label_strat": "Estrategia:",
+    "label_server_name": "Nombre para mostrar:",
+    "label_server_address": "Dirección del servidor:",
+    "label_server_port": "N.° de puerto:",
+
+    "opt_download_lists": "Descargar listas...",
+    "opt_manage_servers": "Administrar servidores...",
+    "opt_exit": "Salir",
+    "opt_about": "Acerca de...",
+    
+    "panellabel_defs": "Definiciones",
+    "panellabel_matches": "Coincidencias",
+
+    "button_define": "Definir",
+    "button_match": "Coincidencias",
+    "button_servers_add": "Agregar",
+    "button_servers_remove": "Eliminar",
+    "button_servers_close": "Cerrar",
+    
+    "state_connecting": "Conectando...",
+    "state_disconnecting": "Desconectando...",
+    "state_connected": "Conectado",
+    "state_disconnected": "Desconectado",
+    "state_client_cmd": "Identificando cliente...",
+    "state_downloading_dblist": "Descargando lista de diccionarios... ({}/{})",
+    "state_downloading_stratlist": "Descargando lista de estrategias... ({}/{})",
+    "state_searching_definitions": "Buscando definiciones...",
+    "state_ready": "Listo.",
+    
+    "tablelabel_server_name": "Nombre",
+    "tablelabel_server_address": "Dirección",
+    "tablelabel_server_port": "Puerto",
+
+    "about_title": "Acerca de WinDict",
+    "about_text": "WinDict es un cliente de diccionario DICT de código abierto para Windows. Permite buscar definiciones y coincidencias de palabras en servidores DICT remotos. \nDerechos de autor 2026-presente, Super Santi Corp.\nhttps://github.com/super-santi-corp/windict",
+
+    "button_ok": "Aceptar",
+
+    "instruction_downloading": "Descargando las listas de diccionarios y estrategias disponibles en el servidor. Sólo se necesita hacerlo una vez y puede durar unos minutos si cuentas con una conexión lenta al servidor."
+}
